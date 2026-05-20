@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Archives | Atmozer Luxury Gallery</title>
+    <meta name="description"
+        content="Explore Atmozer's Visual Archives. Witness the flawless translation of digital concepts and renderings into premium, physically completed luxury residences.">
+
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@200;300;400;500;600&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="gallery-page">
+
+    <!-- Active Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Glassmorphic Navbar -->
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">ATMOZER</a>
+        <ul class="nav-links" style="margin-left: auto; margin-right: 2rem;">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="index.html#about" class="nav-link">About</a></li>
+            <li><a href="index.html#services" class="nav-link">Services</a></li>
+            <li><a href="index.html#process" class="nav-link">Process</a></li>
+            <li><a href="index.html#why-us" class="nav-link">Why Us</a></li>
+            <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="index.html" class="cta-button shimmer-btn" style="padding: 0.75rem 1.75rem; font-size: 0.7rem;">
+            <span>← Back To Portal</span>
+        </a>
+    </nav>
+
+    <!-- Gallery Hero Header -->
+    <header class="gallery-hero">
+        <div class="container">
+            <span class="section-subtitle">Visual Archives</span>
+            <h1 class="font-serif">Vision & Reality</h1>
+            <p class="section-desc" style="margin-left: auto; margin-right: auto;">
+                A curated digital portal mapping Atmozer's completed high-fidelity physical executions alongside our
+                photorealistic three-dimensional blueprints. Select a category below to explore.
+            </p>
+        </div>
+    </header>
+
+    <!-- Category Tabs Container -->
+    <div class="gallery-tabs-container">
+        <div class="gallery-tabs">
+            <button class="gallery-tab-btn active" data-filter="execution">Executed Images</button>
+            <button class="gallery-tab-btn" data-filter="render">Design Renders</button>
+        </div>
+    </div>
+
+    <!-- Gallery Grid Section -->
+    <section class="gallery-grid-section">
+        <div class="container">
+            <div class="gallery-grid">
+
+                <!-- DESIGN RENDERS (6) -->
+                <div class="gallery-card" data-type="render" data-index="0"
+                    data-src="assets/render%20gallery/Byrathi%20-%20Kitchen%20Render%203.webp"
+                    data-title="Byrathi Culinary Island Concept" data-tag="Concept Render">
+                    <img src="assets/render%20gallery/Byrathi%20-%20Kitchen%20Render%203.webp"
+                        alt="Byrathi Culinary Island Concept" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Concept Render</span>
+                        <h3 class="gallery-card-title">Byrathi Culinary Island Concept</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="render" data-index="1"
+                    data-src="assets/render%20gallery/Byrathi%20-%20Pooja%20unit%20Render%202.webp"
+                    data-title="Byrathi Altar Blueprint" data-tag="Concept Render">
+                    <img src="assets/render%20gallery/Byrathi%20-%20Pooja%20unit%20Render%202.webp"
+                        alt="Byrathi Altar Blueprint" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Concept Render</span>
+                        <h3 class="gallery-card-title">Byrathi Altar Blueprint</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="render" data-index="2"
+                    data-src="assets/render%20gallery/Byrathi.webp"
+                    data-title="Byrathi Luxury Living Blueprint" data-tag="Concept Render">
+                    <img src="assets/render%20gallery/Byrathi.webp"
+                        alt="Byrathi Luxury Living Blueprint" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Concept Render</span>
+                        <h3 class="gallery-card-title">Byrathi Luxury Living Blueprint</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="render" data-index="3"
+                    data-src="assets/render%20gallery/02.webp"
+                    data-title="The Amber Accent Dressing Concept" data-tag="Concept Render">
+                    <img src="assets/render%20gallery/02.webp"
+                        alt="The Amber Accent Dressing Concept" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Concept Render</span>
+                        <h3 class="gallery-card-title">The Amber Accent Dressing Concept</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="render" data-index="4"
+                    data-src="assets/render%20gallery/Pooja%20Test%20Render.webp"
+                    data-title="The Stained Oak Sanctuary Blueprint" data-tag="Concept Render">
+                    <img src="assets/render%20gallery/Pooja%20Test%20Render.webp"
+                        alt="The Stained Oak Sanctuary Blueprint" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Concept Render</span>
+                        <h3 class="gallery-card-title">The Stained Oak Sanctuary Blueprint</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="render" data-index="5"
+                    data-src="assets/render%20gallery/Prestige%20Golfshire%20MBR%20Corridor%20Space%20Render.webp"
+                    data-title="Golfshire Master Suite Concept" data-tag="Concept Render">
+                    <img src="assets/render%20gallery/Prestige%20Golfshire%20MBR%20Corridor%20Space%20Render.webp"
+                        alt="Golfshire Master Suite Concept" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Concept Render</span>
+                        <h3 class="gallery-card-title">Golfshire Master Suite Concept</h3>
+                    </div>
+                </div>
+
+
+                <!-- REAL EXECUTION IMAGES (5) -->
+                <div class="gallery-card" data-type="execution" data-index="6"
+                    data-src="assets/Execution%20Gallery/Hero%20Image.webp"
+                    data-title="The Grand Living Pavilion" data-tag="Executed Image">
+                    <img src="assets/Execution%20Gallery/Hero%20Image.webp"
+                        alt="The Grand Living Pavilion" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Executed Image</span>
+                        <h3 class="gallery-card-title">The Grand Living Pavilion</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="execution" data-index="7"
+                    data-src="assets/Execution%20Gallery/Master%20Bedroom%20Corridor_View%201.webp"
+                    data-title="Master Bedroom Foyer" data-tag="Executed Image">
+                    <img src="assets/Execution%20Gallery/Master%20Bedroom%20Corridor_View%201.webp"
+                        alt="Master Bedroom Foyer" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Executed Image</span>
+                        <h3 class="gallery-card-title">Master Bedroom Foyer</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="execution" data-index="8"
+                    data-src="assets/Execution%20Gallery/Daughters%20Bedroom%20Headboard%20Side.webp"
+                    data-title="Daughter's Bedroom Retreat" data-tag="Executed Image">
+                    <img src="assets/Execution%20Gallery/Daughters%20Bedroom%20Headboard%20Side.webp"
+                        alt="Daughter's Bedroom Retreat" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Executed Image</span>
+                        <h3 class="gallery-card-title">Daughter's Bedroom Retreat</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="execution" data-index="9"
+                    data-src="assets/Execution%20Gallery/Pooja%20Room%20Interior.webp"
+                    data-title="The Teak Altar Sanctuary" data-tag="Executed Image">
+                    <img src="assets/Execution%20Gallery/Pooja%20Room%20Interior.webp"
+                        alt="The Teak Altar Sanctuary" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Executed Image</span>
+                        <h3 class="gallery-card-title">The Teak Altar Sanctuary</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="execution" data-index="10"
+                    data-src="assets/Execution%20Gallery/Wet%20Kitchen_View%201.webp"
+                    data-title="The Culinary Wet Suite" data-tag="Executed Image">
+                    <img src="assets/Execution%20Gallery/Wet%20Kitchen_View%201.webp"
+                        alt="The Culinary Wet Suite" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Executed Image</span>
+                        <h3 class="gallery-card-title">The Culinary Wet Suite</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-type="execution" data-index="11"
+                    data-src="assets/Execution%20Gallery/Son's%20Bedroom%20Headboard%20Area%20_View%202.webp"
+                    data-title="The Modern Monolithic Headboard" data-tag="Executed Image">
+                    <img src="assets/Execution%20Gallery/Son's%20Bedroom%20Headboard%20Area%20_View%202.webp"
+                        alt="The Modern Monolithic Headboard" loading="lazy">
+                    <div class="gallery-card-overlay"></div>
+                    <div class="card-corner corner-tl"></div>
+                    <div class="card-corner corner-tr"></div>
+                    <div class="card-corner corner-bl"></div>
+                    <div class="card-corner corner-br"></div>
+                    <div class="gallery-card-content">
+                        <span class="gallery-card-tag">Executed Image</span>
+                        <h3 class="gallery-card-title">The Modern Monolithic Headboard</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Lightbox Modal -->
+    <div id="galleryLightbox" class="gallery-lightbox">
+        <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-arrow lightbox-prev" aria-label="Previous Image">&#10216;</button>
+        <button class="lightbox-arrow lightbox-next" aria-label="Next Image">&#10217;</button>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="Active View">
+            <div class="lightbox-details">
+                <span id="lightboxTag" class="lightbox-tag">Real Work</span>
+                <h3 id="lightboxTitle" class="lightbox-title">The Atmozer Showpiece Penthouse</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Interactive Logic -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // A. Navbar background toggling
+            const navbar = document.querySelector('.navbar');
+            const progressBar = document.getElementById('progressBar');
+
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+                // Toggle Navbar Scrolled class
+                if (scrollTop > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.add('scrolled'); // Force scrolled background for gallery page
+                }
+
+                // Update top progress bar
+                if (progressBar && docHeight > 0) {
+                    const scrollPercentage = (scrollTop / docHeight) * 100;
+                    progressBar.style.width = `${scrollPercentage}%`;
+                }
+            });
+
+            // B. Active Filtering Loop
+            const tabButtons = document.querySelectorAll(".gallery-tab-btn");
+            const galleryCards = document.querySelectorAll(".gallery-card");
+            
+            // Set initial activeCards to only 'execution' elements
+            let activeCards = Array.from(galleryCards).filter(c => c.getAttribute("data-type") === "execution");
+
+            tabButtons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    // Update active tab button state
+                    tabButtons.forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+
+                    const filterValue = btn.getAttribute("data-filter");
+
+                    galleryCards.forEach(card => {
+                        const type = card.getAttribute("data-type");
+
+                        // Apply smooth architectural fade-in transitions
+                        if (type === filterValue) {
+                            card.style.display = "block";
+                            setTimeout(() => {
+                                card.style.opacity = "1";
+                                card.style.transform = "scale(1)";
+                            }, 50);
+                        } else {
+                            card.style.opacity = "0";
+                            card.style.transform = "scale(0.95)";
+                            setTimeout(() => {
+                                card.style.display = "none";
+                            }, 300);
+                        }
+                    });
+
+                    // Recalculate index bounds for lightbox pagination
+                    setTimeout(() => {
+                        activeCards = Array.from(galleryCards).filter(c => {
+                            return c.getAttribute("data-type") === filterValue;
+                        });
+                        // Re-index sequentially for clean pagination
+                        activeCards.forEach((c, idx) => {
+                            c.setAttribute("data-active-index", idx);
+                        });
+                    }, 350);
+                });
+            });
+
+            // Set initial active indexes for 'execution' cards
+            activeCards.forEach((c, idx) => {
+                c.setAttribute("data-active-index", idx);
+            });
+
+            // C. Premium Interactive Lightbox Modal
+            const lightbox = document.getElementById("galleryLightbox");
+            const lightboxImage = document.getElementById("lightboxImage");
+            const lightboxTag = document.getElementById("lightboxTag");
+            const lightboxTitle = document.getElementById("lightboxTitle");
+            const closeBtn = document.querySelector(".lightbox-close");
+            const prevArrow = document.querySelector(".lightbox-prev");
+            const nextArrow = document.querySelector(".lightbox-next");
+
+            let currentActiveIndex = 0;
+
+            const updateLightboxContent = (index) => {
+                const selectedCard = activeCards.find(c => parseInt(c.getAttribute("data-active-index")) === index);
+                if (selectedCard) {
+                    const src = selectedCard.getAttribute("data-src");
+                    const title = selectedCard.getAttribute("data-title");
+                    const tag = selectedCard.getAttribute("data-tag");
+
+                    lightboxImage.style.opacity = "0";
+                    setTimeout(() => {
+                        lightboxImage.src = src;
+                        lightboxTag.textContent = tag;
+                        lightboxTitle.textContent = title;
+                        lightboxImage.style.opacity = "1";
+                    }, 150);
+
+                    currentActiveIndex = index;
+                }
+            };
+
+            galleryCards.forEach(card => {
+                card.addEventListener("click", () => {
+                    const index = parseInt(card.getAttribute("data-active-index"));
+                    updateLightboxContent(index);
+                    lightbox.classList.add("active");
+                    document.body.style.overflow = "hidden"; // Prevent background scroll
+                });
+            });
+
+            const closeLightbox = () => {
+                lightbox.classList.remove("active");
+                document.body.style.overflow = "auto";
+            };
+
+            closeBtn.addEventListener("click", closeLightbox);
+
+            // Close lightbox on click outside content
+            lightbox.addEventListener("click", (e) => {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+
+            // Arrow Pagination clicks
+            prevArrow.addEventListener("click", (e) => {
+                e.stopPropagation();
+                let prevIndex = currentActiveIndex - 1;
+                if (prevIndex < 0) {
+                    prevIndex = activeCards.length - 1; // Loop back
+                }
+                updateLightboxContent(prevIndex);
+            });
+
+            nextArrow.addEventListener("click", (e) => {
+                e.stopPropagation();
+                let nextIndex = currentActiveIndex + 1;
+                if (nextIndex >= activeCards.length) {
+                    nextIndex = 0; // Loop forward
+                }
+                updateLightboxContent(nextIndex);
+            });
+
+            // Keyboard navigation
+            document.addEventListener("keydown", (e) => {
+                if (lightbox.classList.contains("active")) {
+                    if (e.key === "Escape") {
+                        closeLightbox();
+                    } else if (e.key === "ArrowLeft") {
+                        prevArrow.click();
+                    } else if (e.key === "ArrowRight") {
+                        nextArrow.click();
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
